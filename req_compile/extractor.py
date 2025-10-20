@@ -40,7 +40,7 @@ class Extractor(object):
 
         kwargs = {}
         if 'b' not in mode:
-            kwargs = {'encoding': encoding or 'ascii'}
+            pass
         handle = self._open_handle(relative_filename)
         return WithDecoding(handle, **kwargs)
 
